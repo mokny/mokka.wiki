@@ -3,4 +3,4 @@ Welcome to the mokka wiki!
 1. [Installation](Installation)
 1. [Getting Started](GettingStarted)
 1. [Creating a module](Creating-a-Module)
-1. [Communicating with other modules](Inter-Process-Communication)
+   * [Communicating with other modules](Inter-Process-Communication)
