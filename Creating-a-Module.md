@@ -1,4 +1,4 @@
-Basically any Python script can be a module for MOKKA. The only requirement is, that there is a `mokka.toml` file in the root directory of your script.
+Basically any Python script can be a module for MOKKA. The only requirement is, that there is a `mokka.toml` file in the root directory of your script. Keep in mind, that each module runs in a python virtual environment. So if there are any dependencies, these have to be listed at the install section of the mokka.toml.
 
 ## A basic mokka.toml can look like this
 ```toml
