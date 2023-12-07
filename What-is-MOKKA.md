@@ -1,1 +1,3 @@
 Mokka runs python modules as subprocesses and let them communicate with each other. It helps to keep things structured by using workspaces, and makes it easy to manage complex projects. Mokka constantly monitors module processes, taking care of system ressources. Mokka will also run modules in the background, no active shell session is required.
+
+Modules can communicate with each other and with the mokka host system to automate processes. See mokkalib for more information.
