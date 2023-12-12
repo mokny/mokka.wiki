@@ -30,3 +30,27 @@ mokkalib.setEventHandler(myEventHandler)
 result = mokkalib.moduleIsRunning('MODULEIDENT')
 ```
 Will return if the requested module is currently running. Note: Unless defined as secondparameter, the it will only check for the module running in the same workspace as the requesting module.
+
+## Check if a module is installed
+```python
+result = mokkalib.moduleExists('MODULEIDENT')
+```
+Will return if the requested module exists. Note: Unless defined as secondparameter, the it will only check for the module exists in the same workspace as the requesting module.
+
+## Install another module
+```python
+mokkalib.install('PATH')
+```
+This will install a module. The path can either be the ident from the marketplace or an url pointing to a zip file or a local path. The module will be installed into the same workspace unless defined a custom workspace as 2nd parameter.
+
+## Run another module
+```python
+mokkalib.runModule('MODULEIDENT')
+```
+The module will run in the same workspace as the requesting module, unless a custom workspace was defined as second parameter.
+
+## Removing another module
+```python
+mokkalib.remove('MODULEIDENT')
+```
+The module will be removed from current workspace unless a custom workspace was defined as second parameter.
