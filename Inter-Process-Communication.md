@@ -12,4 +12,11 @@ Use:
 mokkalib.init()
 ```
 
-Basically that's it.
+Basically that's it. Now you can use the builtin functions.
+
+## Options
+Options are Strings/Ints/Floats/... that are stored locally by mokka and can be written and read by the module.
+```python
+mokkalib.setOption('MYOPTION', 'My Value')
+result = mokkalib.getOption('MYOPTION')
+```
