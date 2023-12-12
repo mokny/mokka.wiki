@@ -60,3 +60,32 @@ The module will be killed from the same workspace as the requesting module, unle
 mokkalib.remove('MODULEIDENT')
 ```
 The module will be removed from current workspace unless a custom workspace was defined as second parameter.
+
+## Getting the current workspace name
+```python
+result = mokkalib.getWorkspace()
+```
+
+## Getting version information
+```python
+result = mokkalib.getVersion()
+print(result['DAEMON'])
+print(result['LIB'])
+```
+
+## Getting the base path (mokkabase)
+```python
+result = mokkalib.pathBase()
+```
+
+## Getting the API Url
+```python
+result = mokkalib.getAPI()
+```
+
+## Trigger a global event
+```python
+mokkalib.triggerGlobalEvent('MESSAGE')
+```
+This will trigger a global event that will be received by all modules in all workspaces. MESSAGE can be of any type.
+
