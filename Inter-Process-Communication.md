@@ -20,3 +20,4 @@ Options are Strings/Ints/Floats/... that are stored locally by mokka and can be 
 mokkalib.setOption('MYOPTION', 'My Value')
 result = mokkalib.getOption('MYOPTION')
 ```
+Be advised, that the variable type of your option may change if the user changes the option via the commandline. So checking and converting is required.
