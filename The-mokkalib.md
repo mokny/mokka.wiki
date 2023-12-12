@@ -5,7 +5,7 @@ Use:
 ```python
 import mokkalib
 mokkalib.init()
-
+```
 Basically that's it. Now you can use the builtin functions.
 
 ## Options
