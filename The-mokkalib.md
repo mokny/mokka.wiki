@@ -1,16 +1,10 @@
-To communicate with other processes, you need to import ```mokkalib``` at least in the main file of your python project.
-
+## Importing the library
+On installation of your module, the mokkalib.py will be automatically copied to the root folder of your project.
+The file must be imported AND initialized in the main script of the module
 Use:
 ```python
 import mokkalib
-```
-
-Thereafter the library has to be initialized. IMPORTANT: This MUST be done from the main file of your project.
-
-Use:
-```python
 mokkalib.init()
-```
 
 Basically that's it. Now you can use the builtin functions.
 
