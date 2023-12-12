@@ -49,6 +49,12 @@ mokkalib.runModule('MODULEIDENT')
 ```
 The module will run in the same workspace as the requesting module, unless a custom workspace was defined as second parameter.
 
+## Kill another module
+```python
+mokkalib.kill('MODULEIDENT')
+```
+The module will be killed from the same workspace as the requesting module, unless a custom workspace was defined as second parameter.
+
 ## Removing another module
 ```python
 mokkalib.remove('MODULEIDENT')
