@@ -9,11 +9,12 @@ exec = "init.py"
 python = "bin/python"
 
 [INSTALL]
+options.myoption = "Test"
+options.anotheroption = 1
 piplibs = [
     'GitPython'
 ]
 
-options.myoption = "Test"
-options.anotheroption = 1
+
 ```
 The example above assumes, that your main script file is called `init.py` and that your script requires the GitPython library, that will be automatically installed on installation of your module.
