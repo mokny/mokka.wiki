@@ -89,3 +89,13 @@ mokkalib.triggerGlobalEvent('MESSAGE')
 ```
 This will trigger a global event that will be received by all modules in all workspaces. MESSAGE can be of any type.
 
+## Create a workspace
+```python
+mokkalib.workspaceCreate('WORKSPACENAME')
+```
+
+## Delete a workspace
+```python
+mokkalib.workspaceRemove('WORKSPACENAME')
+```
+
