@@ -49,6 +49,12 @@ mokkalib.runModule('MODULEIDENT')
 ```
 The module will run in the same workspace as the requesting module, unless a custom workspace was defined as second parameter.
 
+## Getting the output of another module
+```python
+log = mokkalib.getLog('MODULEIDENT')
+```
+Unless defined as second parameter, the logs will be displayed from a module running in the same workspace.
+
 ## Kill another module
 ```python
 mokkalib.kill('MODULEIDENT')
@@ -98,4 +104,3 @@ mokkalib.workspaceCreate('WORKSPACENAME')
 ```python
 mokkalib.workspaceRemove('WORKSPACENAME')
 ```
-
